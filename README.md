@@ -1,1 +1,1 @@
-# Repository
+# Shawarma game on the terminal
